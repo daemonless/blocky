@@ -18,13 +18,8 @@ Fast and lightweight DNS proxy and ad-blocker for the local network, on FreeBSD.
 | **Source** | [https://github.com/0xERR0R/blocky](https://github.com/0xERR0R/blocky) |
 | **Website** | [https://0xerr0r.github.io/blocky/](https://0xerr0r.github.io/blocky/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -107,6 +102,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Blocky** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install blocky
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -149,6 +152,12 @@ Open `http://<server>:4000` from another machine (the server's own browser can't
 | `4000` | TCP | REST API and Prometheus metrics |
 | `53` | UDP | DNS (UDP and TCP) |
 | `53` | TCP | DNS (UDP and TCP) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`

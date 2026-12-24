@@ -159,7 +159,7 @@ Open `http://<server>:4000` from another machine (the server's own browser can't
 | `latest` / `pkg` | **FreeBSD Port**. Built from FreeBSD packages. | Most users — recommended. |
 | `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
-**Architectures:** amd64
+**Architectures:** amd64, aarch64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`
 **Base:** FreeBSD 15
 
